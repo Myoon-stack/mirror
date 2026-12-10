@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" fill="none">
+  <style>
+    .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+    .m { font-family: "SF Mono", "Cascadia Code", Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="958" height="278" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Step 1: Agent -->
+  <rect x="26" y="76" width="154" height="128" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="44" y="106" class="f" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="0.07em">AGENT</text>
+  <text x="44" y="130" class="f" font-size="16" font-weight="650" fill="#0f172a">Claude Code</text>
+  <rect x="44" y="146" width="118" height="22" rx="11" fill="#f1f5f9"/>
+  <text x="55" y="161" class="m" font-size="10.5" fill="#64748b">Hooks + MCP</text>
+  <text x="44" y="188" class="f" font-size="11" fill="#64748b">Files · Shell · Web</text>
+
+  <!-- Arrow 1 -->
+  <line x1="180" y1="140" x2="218" y2="140" stroke="#cbd5e1" stroke-width="1.8"/>
+  <polygon points="222,140 214,135 214,145" fill="#cbd5e1"/>
+
+  <!-- Step 2: Pre-Execution Gates (Center Mirror Pillar) -->
+  <rect x="224" y="34" width="228" height="212" rx="18" fill="#ffffff" stroke="#bae6fd" stroke-width="1.4"/>
+  <text x="244" y="62" class="f" font-size="10.5" font-weight="700" fill="#0284c7" letter-spacing="0.07em">PRE-EXECUTION GATES</text>
+  <rect x="242" y="76" width="192" height="32" rx="9" fill="#f1f5f9"/>
+  <text x="254" y="96" class="f" font-size="12" font-weight="600" fill="#0f172a">PathGuard · Canonical FS</text>
+  <rect x="242" y="114" width="192" height="32" rx="9" fill="#f1f5f9"/>
+  <text x="254" y="134" class="f" font-size="12" font-weight="600" fill="#0f172a">ColorGuard · CIE OKLab</text>
+  <rect x="242" y="152" width="192" height="32" rx="9" fill="#f1f5f9"/>
+  <text x="254" y="172" class="f" font-size="12" font-weight="600" fill="#0f172a">ShellGate · Python/PS AST</text>
+  <rect x="242" y="190" width="192" height="32" rx="9" fill="#f1f5f9"/>
+  <text x="254" y="210" class="f" font-size="12" font-weight="600" fill="#0f172a">System-1 · Local CUDA NLI</text>
+
+  <!-- Top Branch: Blocked -->
+  <path d="M 452 92 C 478 92, 478 58, 502 58" stroke="#dc2626" stroke-width="1.6" fill="none"/>
+  <polygon points="506,58 498,53 498,63" fill="#dc2626"/>
+  <rect x="508" y="30" width="196" height="56" rx="13" fill="#fef2f2" stroke="#fecaca" stroke-width="1.2"/>
+  <text x="524" y="53" class="f" font-size="12" font-weight="650" fill="#dc2626">Blocked in &lt; 1 ms</text>
+  <text x="524" y="71" class="f" font-size="11" fill="#64748b">Quotes verbatim user rule</text>
+
+  <!-- Bottom Branch: Pass -> External Signed Vault -->
+  <path d="M 452 168 C 478 168, 478 182, 502 182" stroke="#059669" stroke-width="1.6" fill="none"/>
+  <polygon points="506,182 498,177 498,187" fill="#059669"/>
+  <rect x="508" y="114" width="196" height="132" rx="16" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.3"/>
+  <text x="524" y="140" class="f" font-size="10.5" font-weight="700" fill="#059669" letter-spacing="0.07em">EXTERNAL VAULT</text>
+  <text x="524" y="162" class="f" font-size="14.5" font-weight="650" fill="#0f172a">Ed25519 + CoW Blobs</text>
+  <text x="524" y="183" class="f" font-size="11.5" fill="#64748b">Outside workspace repo</text>
+  <rect x="524" y="198" width="164" height="32" rx="8" fill="#ecfdf5"/>
+  <text x="534" y="218" class="m" font-size="10.5" fill="#059669">Keychain · AES · DPAPI</text>
+
+  <!-- Arrow 3 -> Recovery & Browser -->
+  <line x1="704" y1="180" x2="736" y2="180" stroke="#cbd5e1" stroke-width="1.8"/>
+  <polygon points="740,180 732,175 732,185" fill="#cbd5e1"/>
+
+  <!-- Step 4: Capabilities -->
+  <rect x="742" y="34" width="192" height="212" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="760" y="62" class="f" font-size="10.5" font-weight="700" fill="#7c3aed" letter-spacing="0.07em">CONTROL &amp; RECOVERY</text>
+
+  <rect x="758" y="76" width="160" height="46" rx="10" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1"/>
+  <text x="770" y="96" class="m" font-size="12" font-weight="600" fill="#0f172a">mirror undo</text>
+  <text x="770" y="112" class="f" font-size="10.5" fill="#64748b">3-way line revert (7.6 ms)</text>
+
+  <rect x="758" y="130" width="160" height="46" rx="10" fill="#f1f5f9"/>
+  <text x="770" y="150" class="m" font-size="12" font-weight="600" fill="#0f172a">mirror keep</text>
+  <text x="770" y="166" class="f" font-size="10.5" fill="#64748b">Merge runs + Chromium QA</text>
+
+  <rect x="758" y="184" width="160" height="46" rx="10" fill="#f1f5f9"/>
+  <text x="770" y="204" class="m" font-size="12" font-weight="600" fill="#0f172a">mirror dissect</text>
+  <text x="770" y="220" class="f" font-size="10.5" fill="#64748b">0-px CDP &amp; 0-pkt dry-run</text>
+</svg>

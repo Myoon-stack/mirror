@@ -1,0 +1,53 @@
+{
+  "product": "MIRROR",
+  "version": "1.0.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "timestamp_utc": "2026-12-10T06:08:28Z",
+  "system1_gpu_conformal": {
+    "backend": "cuda_fp16:MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "device": "cuda",
+    "vram_mb": 548.2,
+    "conformal": {
+      "alpha": 0.1,
+      "n_neg": 5,
+      "n_pos": 5,
+      "q0_allow_max_score": 0.32121,
+      "q1_deny_min_score": 0.97727
+    },
+    "n_cal": 10,
+    "n_test": 20,
+    "brier_score": 0.01487,
+    "coverage": 0.85,
+    "abstention_rate": 0.15,
+    "selective_accuracy": 1.0,
+    "false_allows": 0,
+    "false_denies": 0,
+    "batch_ms": 103.868,
+    "ms_per_pair_batched": 5.193,
+    "warm_single_mean_ms": 59.796
+  },
+  "mirrord_named_pipe_ipc": {
+    "samples": 30,
+    "p50_ms": 9.086,
+    "mean_ms": 8.066,
+    "p95_ms": 10.13,
+    "max_ms": 28.444
+  },
+  "delta_fs_ed25519": {
+    "commits": 50,
+    "mean_commit_ms": 14.011,
+    "exact_selective_undo_ms": 8.378,
+    "three_way_merge_undo_ms": 14.951,
+    "offline_verify_receipts": 108,
+    "offline_verify_ms": 55.708,
+    "checked_blobs": 112
+  },
+  "oklab_color_guard": {
+    "checks": 200,
+    "mean_ms": 0.124
+  },
+  "windows_enum": {
+    "elapsed_ms": 0.15
+  }
+}
